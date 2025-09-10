@@ -1,0 +1,185 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f5fff8;
+  overflow-x: hidden;
+  color: #333;
+}
+
+/* Gradient text */
+.gradient-text {
+  background: linear-gradient(45deg, #2ecc71, #27ae60, #1abc9c);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+.hero h1 {
+  font-size: 4rem;
+  font-weight: 600;
+}
+.hero p {
+  margin: 1rem 0 2rem;
+  font-size: 1.2rem;
+  color: #fff;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+#particles {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  background: linear-gradient(120deg, #14532d, #052e16);
+}
+
+/* Glass button */
+.btn-glass {
+  padding: 0.8rem 1.8rem;
+  border-radius: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  font-weight: bold;
+  backdrop-filter: blur(10px);
+  text-decoration: none;
+  transition: 0.3s;
+}
+.btn-glass:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Wave divider */
+.wave {
+  height: 150px;
+  background: url('data:image/svg+xml;utf8,<svg viewBox="0 0 1440 320" xmlns="http://www.w3.org/2000/svg"><path fill="%23f5fff8" d="M0,192L80,181.3C160,171,320,149,480,160C640,171,800,213,960,224C1120,235,1280,213,1360,202.7L1440,192L1440,320L0,320Z"/></svg>')
+    no-repeat center/cover;
+}
+.wave.flip {
+  transform: rotate(180deg);
+}
+
+/* Section base */
+.section {
+  padding: 5rem 2rem;
+  text-align: center;
+}
+.section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 2.5rem;
+}
+
+/* Servicios cards */
+.cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+.card {
+  width: 300px;
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.4s;
+}
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.card:hover {
+  transform: translateY(-12px) scale(1.05);
+}
+.card h3 {
+  margin: 1rem 0 0.5rem;
+}
+.card p {
+  padding: 0 1rem 1.5rem;
+}
+
+/* Galería masonry */
+.masonry {
+  column-count: 3;
+  column-gap: 1rem;
+}
+.item {
+  margin-bottom: 1rem;
+  overflow: hidden;
+  border-radius: 12px;
+}
+.item img {
+  width: 100%;
+  display: block;
+  transition: transform 0.4s;
+}
+.item img:hover {
+  transform: scale(1.1);
+}
+
+/* Contacto */
+.contacto form {
+  max-width: 600px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.contacto input,
+.contacto textarea {
+  padding: 1rem;
+  border-radius: 10px;
+  border: 2px solid #27ae60;
+}
+.contacto button {
+  cursor: pointer;
+}
+
+/* Footer */
+footer {
+  background: linear-gradient(120deg, #14532d, #052e16);
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+/* Animations */
+.fade-in,
+.slide-up,
+.zoom-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: 0.8s ease;
+}
+.fade-in.show,
+.slide-up.show,
+.zoom-in.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+.zoom-in {
+  transform: scale(0.9);
+}
+.zoom-in.show {
+  transform: scale(1);
+}
